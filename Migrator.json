@@ -1,9 +1,7 @@
 {
-  "version": "1.0.0.400",
-  "url": "https://github.com/machariabmw/RayMac-Migrator/releases/download/v1.0/RayMacDBM1.0.0.400.exe",
+  "version": "1.0.0.500",
+  "url": "https://github.com/machariabmw/RayMac-Migrator/releases/download/v1.0/RayMacDBM1.0.0.500.exe",
   "notes": [
-    "Initial release",
-    "Resolved Hold/Retrieval Bug",
-    "Added Departmental Stocks Management"
+    "DB Updates from V109 - 116"
   ]
 }
